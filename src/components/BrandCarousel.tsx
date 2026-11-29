@@ -171,10 +171,7 @@ export function BrandCarousel({
             <button
               type="button"
               className="brand-carousel__arrow brand-carousel__arrow--next"
-              onClick={() => {
-                alert("La flecha está respondiendo");
-                goTo(activeIndex + 1);
-              }}
+              onClick={() => goTo(activeIndex + 1)}
               aria-label="Imagen siguiente"
             >
               ›
@@ -188,10 +185,7 @@ export function BrandCarousel({
                   className={`brand-carousel__dot ${
                     index === activeIndex ? "is-active" : ""
                   }`}
-                 onClick={() => {
-                    alert(`Seleccionaste la imagen ${index + 1}`);
-                    goTo(index);
-                  }}
+                  onClick={() => goTo(index)}
                   aria-label={`Ver imagen ${index + 1}`}
                   aria-current={
                     index === activeIndex ? "true" : undefined
